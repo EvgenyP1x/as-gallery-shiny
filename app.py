@@ -3,8 +3,9 @@ import pandas as pd
 from pathlib import Path
 
 # Load painting data
-paintings = pd.read_csv("docs/data/paintings.csv")
+paintings = pd.read_csv(Path(__file__).parent / "www/data/paintings.csv")
 # print(paintings)
+
 
 # ---- UI ----
 app_ui = ui.page_fluid(
